@@ -1,0 +1,5 @@
+{"id":"1","prediction":"two dogs running on the beach","reference":"two dogs running on a beach"}
+{"id":"2","prediction":"the chart shows revenue increase in q4","reference":["revenue increases in q4","q4 has the highest revenue"]}
+{"id":"3","prediction":"a red traffic light above the road","reference":"there is a red traffic signal over a street"}
+{"id":"4","prediction":"microscope image of stained cells","reference":"stained cells are visible in a microscope image"}
+{"id":"5","prediction":"the speaker says hello world","reference":"hello world is spoken"}
