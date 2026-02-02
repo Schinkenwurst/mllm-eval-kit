@@ -56,3 +56,8 @@ mllm-eval --predictions examples/predictions.jsonl --bootstrap 300
 ## License
 
 MIT
+
+## Notes
+
+- Designed for fast iteration in research loops.
+- Can be embedded in CI for model checkpoint comparisons.
